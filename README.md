@@ -15,7 +15,7 @@ Requiere Mindustry build 158 o posterior. El objetivo es que funcione en ambas p
 En Mindustry, abre **Mods → Import Mod → Import From GitHub** y busca:
 
 ```text
-Centauro-Game-xd/vfx-plus-mobile
+Centauro-Game-xd/vfx-mobie-Ios-and-Android
 ```
 
 También puedes comprimir `mod.hjson` y la carpeta `scripts/` en un `.zip` e importarlo desde el juego.
@@ -43,4 +43,4 @@ This new project is inspired by the visual idea of [VFX+](https://github.com/ARC
 
 It uses Mindustry JavaScript scripts only, with no Java classes or custom shaders, so it targets the game's script loader on both Android and iOS. Java-class mods are not supported on iOS. Requires Mindustry build 158 or newer. It is intended for both platforms but has not been tested on physical devices. **Detailed effects** doubles the fragments drawn by each pulse and is off by default to keep mobile rendering lighter.
 
-Import `Centauro-Game-xd/vfx-plus-mobile` from **Mods → Import Mod → Import From GitHub**, or zip `mod.hjson` and `scripts/` and import that archive. The visual effects are client-side and do not change gameplay rules or server state.
+Import `Centauro-Game-xd/vfx-mobie-Ios-and-Android` from **Mods → Import Mod → Import From GitHub**, or zip `mod.hjson` and `scripts/` and import that archive. The visual effects are client-side and do not change gameplay rules or server state.
