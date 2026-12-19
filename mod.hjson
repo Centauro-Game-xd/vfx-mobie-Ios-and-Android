@@ -1,6 +1,6 @@
 name: "vfx-plus-mobile"
 displayName: "VFX Mobile"
 author: "Centauro-Game-xd"
-description: "Mod visual independiente y ligero para Mindustry. Proyecto nuevo inspirado en VFX+ de ARCYDE0078; no incluye código ni recursos del mod original."
+description: "Mod visual ligero para Mindustry, compatible con Android e iOS. Inspirado por VFX+ de ARCYDE0078 (https://github.com/ARCYDE0078/vfx_plus); implementación independiente, sin código ni recursos originales."
 version: "1.0.0"
 minGameVersion: 158
